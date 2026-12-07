@@ -46,7 +46,7 @@
   </a>
   &emsp;
    <a href="https://developer.mozilla.org/es/docs/Web/JavaScript" target="_blank">
-    <img alt="JavaScript" src="https://img.shields.io/badge/javaScript%20-%2314354C.svg?style=plastic&logo=javaScript&logoColor=yellow">
+    <img alt="JavaScript" src="https://img.shields.io/badge/javaScript%20-orange?style=plastic&logo=javaScript&logoColor=yellow">
   </a>
 </p>
 
